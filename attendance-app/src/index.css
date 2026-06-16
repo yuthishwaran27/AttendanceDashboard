@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Absolute reset to destroy Vite's hidden default constraints */
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh !important;
+  display: flex;
+  flex-direction: column;
+}
